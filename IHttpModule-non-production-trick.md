@@ -1,14 +1,11 @@
 >   < system.webServer >
->
 >     < modules >
 >
 >       < add name="ControllerTrick" type="Global.Modules.ControllerTrickModule" />
 >       < add name="CustomHttp" type="Global.Modules.CustomHttpModule" />
 >
 >     </ modules >
->
 >     < validation validateIntegratedModeConfiguration="false" />
->
 >   </ system.webServer >
 
 ***
