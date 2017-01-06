@@ -1,9 +1,14 @@
 >   < system.webServer >
+>
 >     < modules >
+>
 >       < add name="ControllerTrick" type="Global.Modules.ControllerTrickModule" />
 >       < add name="CustomHttp" type="Global.Modules.CustomHttpModule" />
+>
 >     </ modules >
+>
 >     < validation validateIntegratedModeConfiguration="false" />
+>
 >   </ system.webServer >
 
 ***
@@ -12,6 +17,7 @@
 >     ViewBag.Title = "Module";
 >     Layout = null;
 > }
+>
 > < h2 >Let's avoid markup generation from controller: "@Model". :)</ h2 >
 
 ***
