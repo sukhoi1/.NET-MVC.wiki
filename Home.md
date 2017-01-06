@@ -11,4 +11,5 @@ To Read:
 * http://www.slideshare.net/oazabir/10-performance-and-scalability-secrets-of-aspnet-websites
 * http://omaralzabir.com/mvp-open-day-2011-at-cambridge/
 
+* https://www.codeproject.com/kb/aspnet/10aspnetperformance.aspx
 * Source: http://omaralzabir.com/
